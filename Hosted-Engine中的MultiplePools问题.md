@@ -54,7 +54,7 @@
     * hosted-engine --start-pool
 
 * 就相当于连接到Hosted Engine的隐藏数据中心，并且激活了这个数据中心
-* 此时主机就不能再连接到起他StoragePool了，因为它已经连接到了一个StoragePool，所以报错
+* 此时主机就不能再连接到其他StoragePool了，因为它已经连接到了一个StoragePool，所以报错
 * 因此，那两个命令在部署完毕以后是 **不应该使用** 的
 
 
