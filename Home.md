@@ -1,7 +1,7 @@
 Welcome to Eayun/Documents wiki! 
 
-## 研发技能表
-* [[ 研发技能表 ]]
+## 新手参考
+* [[ 新手参考 ]]
 
 ## Workaround
 * [[ 在Hosted Engine中使用本地存储 ]]
